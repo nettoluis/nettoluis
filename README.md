@@ -73,7 +73,7 @@
       <td>
         <img
           align="center"
-          src="https://github-stats-extended.vercel.app/api/top-langs?username=nettoluis&hide=javascript,html,css,alloy&langs_count=5&theme=tokyonight"
+          src="https://github-stats-extended.vercel.app/api/top-langs?username=nettoluis&hide=javascript,html,css,alloy,dart,rust&langs_count=5&theme=tokyonight"
           alt="GitHub Stats - Top Langs"
         />
       </td>
